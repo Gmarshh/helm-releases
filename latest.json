@@ -1,0 +1,7 @@
+{
+    "versionCode":  1,
+    "versionName":  "1.0.0",
+    "apkUrl":  "https://github.com/Gmarshh/helm-releases/releases/download/v1.0.0/Helm-1.0.0.apk",
+    "sha256":  "829395436706c030bc7f9d870456d02da8f00256003d64116a495570fca46cb9",
+    "notes":  "First standalone Android build of Helm."
+}
