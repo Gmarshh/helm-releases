@@ -1,7 +1,7 @@
 {
-    "versionCode":  1,
-    "versionName":  "1.0.0",
-    "apkUrl":  "https://github.com/Gmarshh/helm-releases/releases/download/v1.0.0/Helm-1.0.0.apk",
-    "sha256":  "829395436706c030bc7f9d870456d02da8f00256003d64116a495570fca46cb9",
-    "notes":  "First standalone Android build of Helm."
+    "versionCode":  2,
+    "versionName":  "1.0.1",
+    "apkUrl":  "https://github.com/Gmarshh/helm-releases/releases/download/v1.0.1/Helm-1.0.1.apk",
+    "sha256":  "276ddd44a4d79c259a6b7a2d6702e35de7c8bd5fb63c27c9476f2e98bba3639e",
+    "notes":  "Pair screen asks only for the pairing code."
 }
