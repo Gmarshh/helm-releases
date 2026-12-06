@@ -1,7 +1,7 @@
 {
-    "versionCode":  2,
-    "versionName":  "1.0.1",
-    "apkUrl":  "https://github.com/Gmarshh/helm-releases/releases/download/v1.0.1/Helm-1.0.1.apk",
-    "sha256":  "276ddd44a4d79c259a6b7a2d6702e35de7c8bd5fb63c27c9476f2e98bba3639e",
-    "notes":  "Pair screen asks only for the pairing code."
+    "versionCode":  3,
+    "versionName":  "1.0.2",
+    "apkUrl":  "https://github.com/Gmarshh/helm-releases/releases/download/v1.0.2/Helm-1.0.2.apk",
+    "sha256":  "bf90ea993e2fc395c9279098ee959e64031cdc75af5ea47e0ac542a8e5f6d05a",
+    "notes":  "Edge-to-edge navigation, redesigned tabs, keyboard-safe composers, light navigation buttons"
 }
